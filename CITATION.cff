@@ -1,0 +1,7 @@
+cff-version: "1.2.0"
+message: "Please credit tunnell-congruent-numbers, link to https://github.com/leelan5334-svg/tunnell-congruent-numbers and indicate whether you made changes. See ATTRIBUTION.md for examples."
+type: "software"
+title: "Tunnell 判据与有理直角三角形 (tunnell-congruent-numbers)"
+authors: [{"name": "tunnell-congruent-numbers"}]
+repository-code: "https://github.com/leelan5334-svg/tunnell-congruent-numbers"
+url: "https://github.com/leelan5334-svg/tunnell-congruent-numbers"

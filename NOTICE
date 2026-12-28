@@ -1,0 +1,21 @@
+tunnell-congruent-numbers — Tunnell 判据与有理直角三角形
+https://github.com/leelan5334-svg/tunnell-congruent-numbers
+
+This is the upstream project's attribution notice. The reference version
+is the original, unmodified release of this project. This description
+does not state the modification status of a downstream copy.
+
+Original software and Lean proofs are licensed under Apache-2.0 (LICENSE).
+Original papers, figures and documentation are licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+For credit examples and scope, see ATTRIBUTION.md.
+
+Problem templates from Goldbach Proofs adapt statements from Formal
+Conjectures (Copyright 2025 The Formal Conjectures Authors).
+https://github.com/CGandGameEngineLearner/goldbach-proofs
+https://github.com/google-deepmind/formal-conjectures
+The compatibility work uses OpenAI math and Mathlib. See the file headers
+and problems/Tunnell/compatibility/ for licenses and changes.
+Some candidate points come from The LMFDB Collaboration.
+https://www.lmfdb.org/EllipticCurve/Q/CongruentNumbers
+See problems/Tunnell/notes/AREA_SOURCES.md for data provenance.

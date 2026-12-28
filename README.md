@@ -37,3 +37,11 @@ python -B -X utf8 tools/check_coefficients.py
 ~~~
 
 研究、证明与代码有 AI 参与。保留 [OpenAI](problems/Tunnell/compatibility/LICENSE-OAI.txt)、[Mathlib](problems/Tunnell/compatibility/LICENSE-Mathlib.txt) 和 [Goldbach](problems/Tunnell/compatibility/LICENSE-Goldbach.txt) 相关许可。数据库只用来提供候选有理点，出处见 [LMFDB](https://www.lmfdb.org/EllipticCurve/Q/CongruentNumbers)。
+
+## 使用许可与署名
+
+原创代码和 Lean 证明采用 [Apache-2.0](LICENSE)，原创论文、图表与说明采用 [CC BY 4.0](legal/CC-BY-4.0.txt)。两者都允许商用、修改和再分发。第三方材料沿用原许可。
+
+> [tunnell-congruent-numbers](https://github.com/leelan5334-svg/tunnell-congruent-numbers) · Tunnell 判据与有理直角三角形 · 未修改
+
+改编时请将“未修改”换成“已修改”并简述改动。参见[署名示例与第三方来源](ATTRIBUTION.md)、[代码署名声明](NOTICE)和[引用信息](CITATION.cff)。
