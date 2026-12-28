@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Mode family436
+Module list SHA256 39fe4bb337d5a4dd76fdff710450d907c20b6224cdb9129bf7d8110ffb56aec3
+Replay source SHA256 61d33a113878482f212f19c87ba1426ec8cb7e0ab4cbfee0926d3c40b7248883
+Replayed 1 of 125 through Conjectures.MathEncyclopedia.TunnellConverseOdd.Bridge
+Replayed 2 of 125 through Conjectures.MathEncyclopedia.TunnellConverseOdd.ThetaModularity
+Replayed 3 of 125 through Conjectures.MathEncyclopedia.TunnellConverseOdd.CMForm
+Replayed 100 of 125 through Conjectures.MathEncyclopedia.TunnellConverseOdd.GaussPhase
+Replayed 125 of 125 through standalone.FamilyConsequences
+PASS direct kernel dependency walk from 4090 theorem entries over 89738 constants. Axioms [propext, Classical.choice, Quot.sound].
+Duplicate theorem bodies rechecked under temporary names 2.
+PASS kernel replay on Mathlib. Modules 125, declarations 4809, theorem constants 4090, unsafe or partial skipped 5, theorems skipped 0, new axioms 0.

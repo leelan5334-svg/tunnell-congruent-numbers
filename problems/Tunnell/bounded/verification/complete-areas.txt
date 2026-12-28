@@ -1,0 +1,16 @@
+PASS exact sign-weighted counts and largest-square reduction for all 10001 Lean rows.
+PASS 40004 packed coefficients at indices 0 through 10000 against the four full histograms.
+PASS 5742 distinct positive areas through 10000, including all 2885 through 5000.
+PASS 3503 distinct squarefree cores. bounded 664, sieve 1044, LMFDB 1795.
+Area rows by source, including square multiples. bounded 1990, sieve 1418, LMFDB 2334.
+Maximum decimal digits of v 662 at area 9533.
+PASS primitive parameters, square certificates, positive rational sides, area and Pythagoras.
+PASS coverage of every count-test success and preservation of all 1402 bounded examples.
+Public candidates are inputs only. Offline validation checks exact triangles and the selected-pair digest.
+Neither a general theorem nor a proof of nonexistence for unlisted areas follows from this table alone.
+LMFDB CN.MWgroup first 10000 lines SHA256 880ca653f3daa3fe51706635b585afc1ba2265383a1335ea5a5eba3bf3f6b951
+Selected LMFDB core pairs SHA256 14d31c59f97d6fceb6375a5035ad3cef2face89a714adb8ccc5c59b448cfa508
+Sieve table SHA256 4eaa9926949f35342ae36c6d10eb68622bd871980b538aab82b76b9cc4c583e7
+Count table SHA256 5053a21e98d74e4840006971d827cb1b62fb3f99640145c1159cc9c6cc392a3d
+Uncompressed triangle table SHA256 595aa9c45e9ed86ec9b6406df27de9aabb750047c7169fd09e3e37b6686ccdc0
+Compressed triangle table SHA256 1f3fe573bf2e7783f315a1f70c89c04b9f7f9050391f4a6a8310abfcf3bdf6d1

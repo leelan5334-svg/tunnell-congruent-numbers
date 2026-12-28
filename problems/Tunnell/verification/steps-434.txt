@@ -1,0 +1,23 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Source SHA256 dad5e91b6d612fdd5011fe1289a91551f2ef4147fdd5eff9876a5dabe2e0aa8c  audit/TriangleSteps.lean
+Source SHA256 738ebc6c37078ac73159df79392b9f18db97373e688abf7bb7fe9d3857820e6f  audit/CheckTriangleSteps.lean
+Source SHA256 61d33a113878482f212f19c87ba1426ec8cb7e0ab4cbfee0926d3c40b7248883  audit/ReplayProject.lean
+Source SHA256 937b2a9e9c985d9e259015b8cad0d7e24348ed3e350e249d131c6a819e5b79e2  tools/area_lookup.py
+Module list SHA256 44b26ba08e6298d82d6f8cdf916eef27fe94ec62946ecd8c2f71c26fabc6f1cb
+PASS 5742 certified integer areas, one exact step each, independently checked by cross multiplication.
+PASS positivity, Pythagoras, unchanged area and odd numerator and denominator of 2*c_next/c.
+Maximum numerator or denominator after one step 17583 bits.
+PASS area 6 and three nonintegral areas (3/2, 6/49, 27/8), three steps each, swapped legs and exact decimals.
+Triangle step source SHA256 fa323bc739f8f0486b4019e471fb90d8d33238ccf84b653bc2efe9e61d6282c2
+Exact output SHA256 f2255a5575c845f26649cc26cdf88eda052451632bf9260ed8df2316e453aac1. Bytes 4969312.
+'TriangleSteps.advance_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSteps.orbit_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSteps.distinct_hypotenuses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSteps.infinitely_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replayed 1 of 1 through audit.TriangleSteps
+PASS direct kernel dependency walk from 13 theorem entries over 14396 constants. Axioms [propext, Classical.choice, Quot.sound].
+Duplicate theorem bodies rechecked under temporary names 0.
+PASS kernel replay on Mathlib. Modules 1, declarations 24, theorem constants 13, unsafe or partial skipped 1, theorems skipped 0, new axioms 0.
+Object SHA256 670e49161b32165d914ff10a62881e670b5410054b73b07a2db8574310071eab before and after replay and execution.
+PASS Lean and Python agree on 5742 first steps and 12 further test outputs.

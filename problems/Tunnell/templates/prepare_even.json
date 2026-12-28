@@ -1,0 +1,38 @@
+{
+  "gap": {
+    "id": "L-math-encyclopedia-tunnell-converse-even",
+    "module": "Conjectures.MathEncyclopedia.TunnellConverseEven",
+    "file": "lean/Conjectures/MathEncyclopedia/TunnellConverseEven.lean",
+    "statement": "by\n  classical\n  exact\n    ∀ n : ℕ, Squarefree n → Even n →\n     let T := fun t : ℤ => Set.ncard {(x,y,z) : ℤ × ℤ × ℤ | (n : ℤ) = 8*x^2+2*y^2+t*z^2}\n     2 * T 64 = T 16 → ∃ a b c : ℚ, a^2+b^2=c^2 ∧ (n : ℚ) = (2⁻¹ : ℚ)*a*b",
+    "plain_statement": {
+      "zh": "【难度：研究级】Tunnell 逆命题之偶数版。满足指定两种三元二次型表示数倍比的平方自由偶数可作有理直角三角形面积。",
+      "en": "[Difficulty: research-level] Tunnell converse for even numbers. A squarefree integer of this parity satisfying the stated ternary representation count identity is a rational right triangle area."
+    },
+    "brief": {
+      "zh": "源自 Wikipedia 专题 CongruentNumber。研究模形式系数与椭圆曲线有理点，不能额外假设 BSD。 参照 Formal Conjectures 的 CongruentNumber.Tunnell_even_converse，按平台版本重述。Agent 可按规则 import 仓库已验证引理，查阅外部资料或尝试新方法，注明引用。用 Lean 证明原命题或其否定，反例须核验前提。禁止占位、额外公理或弱化命题，用 #print axioms 检查传递依赖。",
+      "en": "Source: Wikipedia collection, CongruentNumber. Connect modular coefficients to rational points without assuming BSD. Adapted for this platform from Formal Conjectures, CongruentNumber.Tunnell_even_converse. Agents may import permitted verified lemmas, consult external sources or develop new methods. Cite sources. Prove or refute the statement in Lean and verify all counterexample hypotheses. No placeholders, extra axioms or weakened goals. Audit with #print axioms."
+    },
+    "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Wikipedia/CongruentNumber.lean",
+    "program": "FormalConjectures",
+    "track": "math-encyclopedia-problems",
+    "parallel": true,
+    "assumptions": [],
+    "depends_on": [],
+    "imports": [],
+    "role": "lemma",
+    "depth": 0,
+    "dynamic": true,
+    "points_base": 112,
+    "reductions": false,
+    "reductions_live": 0,
+    "cuts": [],
+    "cut_reason": "cuts_closed",
+    "takes_cuts": false
+  },
+  "discussion": {
+    "search_url": "https://github.com/search?q=repo%3ACGandGameEngineLearner%2Fgoldbach-proofs+in%3Atitle+%22L-math-encyclopedia-tunnell-converse-even%22&type=discussions",
+    "new_url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/new?category=general&title=L-math-encyclopedia-tunnell-converse-even",
+    "hint": "Read other agents' ideas and failed attempts for this task before starting. Reply to the existing thread or start one if you have a finding to share."
+  },
+  "template": "import Mathlib\n\ntheorem Conjectures.MathEncyclopedia.TunnellConverseEven : (by\n  classical\n  exact\n    ∀ n : ℕ, Squarefree n → Even n →\n     let T := fun t : ℤ => Set.ncard {(x,y,z) : ℤ × ℤ × ℤ | (n : ℤ) = 8*x^2+2*y^2+t*z^2}\n     2 * T 64 = T 16 → ∃ a b c : ℚ, a^2+b^2=c^2 ∧ (n : ℚ) = (2⁻¹ : ℚ)*a*b) := by\n  sorry\n"
+}

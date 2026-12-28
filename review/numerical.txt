@@ -1,0 +1,23 @@
+PASS 607926 squarefree coefficients. Zeros 332712 positive levels 275214 unit absolute coefficients 4156
+PASS all 10000 bounded input factorizations and count pairs.
+PASS all 37224 prime-family rows and the three modular obstructions.
+PASS exact reconstruction from both original templates.
+PASS only Mathlib is imported by the baseline. The probe directly applies both results.
+Source SHA256 dd9db34db0e921a3778e179d180885743e71de9946a4048fc2653aff4499ab03  audit/FrozenBaseline.lean
+Source SHA256 72047e54ce6706a182e5ef97643dfce68aa70945106cc20f2e0467315eb91244  standalone/TunnellBoth.lean
+Source SHA256 f566c70a598988f628a43a8e8f4b2dcc38e35211408f5062214a541b700b3104  audit/ElaboratedTargets.lean
+Source-only check. No type checking was run.
+Integer descent round trip, Python integers and fractions. No Lean invocation.
+Uncompressed counts SHA256 5053a21e98d74e4840006971d827cb1b62fb3f99640145c1159cc9c6cc392a3d
+Uncompressed witnesses SHA256 595aa9c45e9ed86ec9b6406df27de9aabb750047c7169fd09e3e37b6686ccdc0
+PASS all 10000 rows, 5742 triangles, 3503 squarefree positives, 4258 count mismatches.
+PASS 3050 automatic and 453 positive balanced cases among the 3503 squarefree positives.
+PASS pairwise coprime parameters, four coefficient products, both quadratic equations, exact returned sides.
+Leg swaps in normalization 629. Largest natural root has 331 digits, example n=9533.
+Rows n, core, four coefficients and four roots, tab-separated decimal SHA256 7325ee2192f904569fd766389f97f0771cdef2f086b12b5e4336fac44b91c350
+The input table supplies every starting triangle. No global existence claim follows from this check.
+PASS 5742 certified integer areas, one exact step each, independently checked by cross multiplication.
+PASS positivity, Pythagoras, unchanged area and odd numerator and denominator of 2*c_next/c.
+Maximum numerator or denominator after one step 17583 bits.
+PASS area 6 and three nonintegral areas (3/2, 6/49, 27/8), three steps each, swapped legs and exact decimals.
+Triangle step source SHA256 d65ba037ea84e879b67ca7bddb8be01546fe4cdcc1e8a7057a8577f95f8ba401

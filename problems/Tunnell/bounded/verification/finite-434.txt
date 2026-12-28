@@ -1,0 +1,26 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+PASS indices 1..10000. Triangles 5742, explicit square factors 1678, count mismatches 2580.
+Table SHA256 1f3fe573bf2e7783f315a1f70c89c04b9f7f9050391f4a6a8310abfcf3bdf6d1
+Source SHA256 51f4b68691b6bcec73b3155184b4a05c89ea0169c0baec9e45cda7d506bb6fcf  standalone/Witness.lean
+Source SHA256 2682919def0cd3bd6573624fd0a66b57fa71898993ab6f73759a449a540ef980  standalone/PackedCounts.lean
+Source SHA256 11e93d9ce2490408561fea8fce3dd3f33057a624fe25aa8766aa8545a7422838  standalone/FiniteCriterion.lean
+Source SHA256 91ccf0d585c4a50d5a563af6c2fb3ba8a1f966540301b36008829e3ca716e87c  audit/FiniteTenThousand.lean
+'TunnellWitness.hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellWitness.findSides_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellWitness.bounded_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellWitness.bounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean standalone/Witness.lean exit 0
+'TunnellFinite.extract_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellFinite.digit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean standalone/PackedCounts.lean exit 0
+'TunnellFinite.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellFinite.odd_of_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellFinite.even_of_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean standalone/FiniteCriterion.lean exit 0
+'TunnellFinite.interval_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellFinite.bounded_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellFinite.bounded_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellFinite.bounded_square_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean audit/FiniteTenThousand.lean exit 0
+PASS both bounded implications using only local elementary modules and Mathlib.

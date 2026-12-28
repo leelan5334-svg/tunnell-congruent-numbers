@@ -1,0 +1,18 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Local compatibility edition
+Root Conjectures.MathEncyclopedia.TunnellConverseOdd.ExactReduction
+Build flag warningAsError True
+Dependency modules 96
+Current successful records 96
+Successful modules with output 0
+Source bytes 1524254
+Olean bytes (public files only) 128802560
+Olean bytes (server parts) 0
+Olean bytes (private parts) 0
+Olean bytes (all parts) 128802560
+SHA256 of sorted source digests 561c8e841b5e79cee5f8e7de011f01e1664a7a5da84b10361ac04fec6bb06fff
+Root build fingerprint a20809a61adb666253400ba79aeeaaa2f917cc57595a4a3eadd6c897f6a352d2
+PASS dependency closure, actual sources, build inputs, exit status and object sizes
+SHA256 of compressed module ledger e18b1f9991e38de1e27eea862aa837fa5a6433db405d34eb2c97bbe1ba7d1b91
+Check final theorem types and axioms in separate Lean logs.

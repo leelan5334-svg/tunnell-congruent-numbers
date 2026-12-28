@@ -1,0 +1,116 @@
+Preflight of historical archive and ledger
+PASS clean review bundle. 119 members and manifest.
+PASS two frozen statements, matching strict proof reports, 91 local and 14599 external dependencies.
+This checks sources and saved evidence. It does not run Lean.
+
+Current compilation and goal replay
+2026-12-28T14:51:42Z Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release) Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+2026-12-28T14:51:42Z Source local434 needed 91 cached 0 initially ready 5 critical path 28
+2026-12-28T14:57:10Z PROGRESS 1 / 91 elapsed 331.2 free GiB 137.92 Conjectures.MathEncyclopedia.TunnellConverseOdd.CompatQuadratic 157.437
+2026-12-28T14:57:41Z PROGRESS 2 / 91 elapsed 362.6 free GiB 137.91 Conjectures.MathEncyclopedia.TunnellConverseOdd.Hurwitz 31.438
+2026-12-28T14:59:16Z PROGRESS 3 / 91 elapsed 457.5 free GiB 137.61 Conjectures.MathEncyclopedia.TunnellConverseOdd.HurwitzOrders 94.89
+2026-12-28T14:59:40Z PROGRESS 4 / 91 elapsed 481.2 free GiB 137.59 Conjectures.MathEncyclopedia.TunnellConverseOdd.QuadInt 23.672
+2026-12-28T14:59:56Z PROGRESS 5 / 91 elapsed 497.1 free GiB 137.59 Conjectures.MathEncyclopedia.TunnellConverseOdd.GenusChar 15.922
+2026-12-28T15:00:31Z PROGRESS 6 / 91 elapsed 533.0 free GiB 137.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.TunnellBijections 35.875
+2026-12-28T15:01:22Z PROGRESS 7 / 91 elapsed 583.4 free GiB 137.8 Conjectures.MathEncyclopedia.TunnellConverseOdd.GenusTheory 50.391
+2026-12-28T15:02:20Z PROGRESS 8 / 91 elapsed 641.6 free GiB 137.53 Conjectures.MathEncyclopedia.TunnellConverseOdd.ThreeSquares 58.265
+2026-12-28T15:02:53Z PROGRESS 9 / 91 elapsed 674.4 free GiB 136.76 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossEmbed 32.797
+2026-12-28T15:04:13Z PROGRESS 10 / 91 elapsed 754.1 free GiB 136.38 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossTorsor 79.672
+2026-12-28T15:04:45Z PROGRESS 11 / 91 elapsed 786.3 free GiB 136.36 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossSplit 32.172
+2026-12-28T15:04:59Z PROGRESS 12 / 91 elapsed 800.7 free GiB 136.34 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyBasic 14.453
+2026-12-28T15:05:45Z PROGRESS 13 / 91 elapsed 847.0 free GiB 136.17 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossLattice 46.25
+2026-12-28T15:06:01Z PROGRESS 14 / 91 elapsed 862.4 free GiB 136.17 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossTrace 15.391
+2026-12-28T15:06:16Z PROGRESS 15 / 91 elapsed 877.8 free GiB 136.17 Conjectures.MathEncyclopedia.TunnellConverseOdd.Manin32 15.453
+2026-12-28T15:06:31Z PROGRESS 16 / 91 elapsed 892.9 free GiB 136.16 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossCoordinates 15.062
+2026-12-28T15:06:45Z PROGRESS 17 / 91 elapsed 906.4 free GiB 136.08 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossRamified 13.547
+2026-12-28T15:06:59Z PROGRESS 18 / 91 elapsed 920.7 free GiB 135.93 Conjectures.MathEncyclopedia.TunnellConverseOdd.ManinPeriods 14.281
+2026-12-28T15:07:12Z PROGRESS 19 / 91 elapsed 933.1 free GiB 135.93 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareySaw 12.422
+2026-12-28T15:07:24Z PROGRESS 20 / 91 elapsed 946.0 free GiB 135.93 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossReindex 12.813
+2026-12-28T15:07:36Z PROGRESS 21 / 91 elapsed 957.5 free GiB 135.93 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyArcs 11.5
+2026-12-28T15:07:49Z PROGRESS 22 / 91 elapsed 971.0 free GiB 135.93 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossFourier 13.515
+2026-12-28T15:08:13Z PROGRESS 23 / 91 elapsed 994.5 free GiB 135.9 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossGlue 23.5
+2026-12-28T15:08:36Z PROGRESS 24 / 91 elapsed 1017.8 free GiB 135.89 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossShell 19.281
+2026-12-28T15:09:03Z PROGRESS 25 / 91 elapsed 1044.4 free GiB 135.9 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyCount 26.594
+2026-12-28T15:09:19Z PROGRESS 26 / 91 elapsed 1060.5 free GiB 135.9 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossRepresentatives 16.14
+2026-12-28T15:09:30Z PROGRESS 27 / 91 elapsed 1071.6 free GiB 135.79 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossWeights 11.094
+2026-12-28T15:09:40Z PROGRESS 28 / 91 elapsed 1081.6 free GiB 135.79 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyKernel 9.984
+2026-12-28T15:09:50Z PROGRESS 29 / 91 elapsed 1091.9 free GiB 135.79 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyProgression 10.266
+2026-12-28T15:10:01Z PROGRESS 30 / 91 elapsed 1102.2 free GiB 135.79 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossSignCount 10.328
+2026-12-28T15:10:12Z PROGRESS 31 / 91 elapsed 1113.1 free GiB 135.79 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossTwist 10.875
+2026-12-28T15:10:21Z PROGRESS 32 / 91 elapsed 1122.9 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyPotential 9.812
+2026-12-28T15:10:32Z PROGRESS 33 / 91 elapsed 1133.6 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossLocal 10.719
+2026-12-28T15:10:42Z PROGRESS 34 / 91 elapsed 1143.7 free GiB 135.79 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyHecke 10.109
+2026-12-28T15:10:53Z PROGRESS 35 / 91 elapsed 1154.4 free GiB 135.79 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossMultiplicity 10.672
+2026-12-28T15:11:04Z PROGRESS 36 / 91 elapsed 1165.7 free GiB 135.79 Conjectures.MathEncyclopedia.TunnellConverseOdd.DiscCharacter 11.313
+2026-12-28T15:11:13Z PROGRESS 37 / 91 elapsed 1174.9 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyLines 9.234
+2026-12-28T15:11:24Z PROGRESS 38 / 91 elapsed 1185.2 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossPairs 10.281
+2026-12-28T15:11:34Z PROGRESS 39 / 91 elapsed 1195.2 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.DiscKron 10.032
+2026-12-28T15:11:44Z PROGRESS 40 / 91 elapsed 1205.5 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossDiagonal 10.234
+2026-12-28T15:11:54Z PROGRESS 41 / 91 elapsed 1215.5 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossGenerator 10.016
+2026-12-28T15:12:03Z PROGRESS 42 / 91 elapsed 1224.8 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyRayStep 9.296
+2026-12-28T15:12:13Z PROGRESS 43 / 91 elapsed 1234.8 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.DiscPrimitive 9.954
+2026-12-28T15:12:22Z PROGRESS 44 / 91 elapsed 1243.8 free GiB 135.78 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyPath 9.093
+2026-12-28T15:12:32Z PROGRESS 45 / 91 elapsed 1254.0 free GiB 135.77 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossDivisibility 10.188
+2026-12-28T15:12:43Z PROGRESS 46 / 91 elapsed 1264.3 free GiB 135.77 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossForward 10.265
+2026-12-28T15:12:57Z PROGRESS 47 / 91 elapsed 1279.0 free GiB 135.62 Conjectures.MathEncyclopedia.TunnellConverseOdd.ThetaModularity 14.688
+2026-12-28T15:13:08Z PROGRESS 48 / 91 elapsed 1289.2 free GiB 135.62 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyAverage 10.187
+2026-12-28T15:13:24Z PROGRESS 49 / 91 elapsed 1305.1 free GiB 135.62 Conjectures.MathEncyclopedia.TunnellConverseOdd.CMForm 15.922
+2026-12-28T15:13:32Z PROGRESS 50 / 91 elapsed 1313.8 free GiB 135.62 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyRoute 8.735
+2026-12-28T15:13:42Z PROGRESS 51 / 91 elapsed 1323.8 free GiB 135.62 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossAverage 9.953
+2026-12-28T15:13:52Z PROGRESS 52 / 91 elapsed 1333.5 free GiB 135.62 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossReverse 9.734
+2026-12-28T15:14:08Z PROGRESS 53 / 91 elapsed 1350.0 free GiB 135.61 Conjectures.MathEncyclopedia.TunnellConverseOdd.CMFricke 16.453
+2026-12-28T15:14:19Z PROGRESS 54 / 91 elapsed 1360.5 free GiB 135.61 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyDilation 10.516
+2026-12-28T15:14:28Z PROGRESS 55 / 91 elapsed 1370.0 free GiB 135.61 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyFan 9.5
+2026-12-28T15:14:44Z PROGRESS 56 / 91 elapsed 1385.4 free GiB 135.61 Conjectures.MathEncyclopedia.TunnellConverseOdd.GaussianHecke 15.406
+2026-12-28T15:14:54Z PROGRESS 57 / 91 elapsed 1395.4 free GiB 135.61 Conjectures.MathEncyclopedia.TunnellConverseOdd.GridTerms 9.969
+2026-12-28T15:15:04Z PROGRESS 58 / 91 elapsed 1405.2 free GiB 135.61 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossPullback 9.812
+2026-12-28T15:15:20Z PROGRESS 59 / 91 elapsed 1421.7 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.CMTwist 16.5
+2026-12-28T15:15:30Z PROGRESS 60 / 91 elapsed 1432.0 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossIdentity 10.329
+2026-12-28T15:15:41Z PROGRESS 61 / 91 elapsed 1442.4 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyBernoulli 10.406
+2026-12-28T15:15:50Z PROGRESS 62 / 91 elapsed 1451.7 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyTable 9.265
+2026-12-28T15:16:00Z PROGRESS 63 / 91 elapsed 1461.5 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyUnits 9.797
+2026-12-28T15:16:10Z PROGRESS 64 / 91 elapsed 1471.2 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.GridPrimitive 9.719
+2026-12-28T15:16:19Z PROGRESS 65 / 91 elapsed 1480.1 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspPrimitive 8.891
+2026-12-28T15:16:29Z PROGRESS 66 / 91 elapsed 1490.1 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossReduction 10.015
+2026-12-28T15:16:39Z PROGRESS 67 / 91 elapsed 1500.4 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyFiveThirteen 10.266
+2026-12-28T15:16:49Z PROGRESS 68 / 91 elapsed 1510.2 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyInverse 9.891
+2026-12-28T15:16:58Z PROGRESS 69 / 91 elapsed 1519.6 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.GridFactors 9.359
+2026-12-28T15:17:08Z PROGRESS 70 / 91 elapsed 1529.3 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.GridSites 9.672
+2026-12-28T15:17:24Z PROGRESS 71 / 91 elapsed 1545.2 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.GrossThirteen 15.953
+2026-12-28T15:17:33Z PROGRESS 72 / 91 elapsed 1554.4 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspTransport 9.187
+2026-12-28T15:17:43Z PROGRESS 73 / 91 elapsed 1564.5 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspVertical 10.079
+2026-12-28T15:17:53Z PROGRESS 74 / 91 elapsed 1574.4 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyTrace 9.906
+2026-12-28T15:18:02Z PROGRESS 75 / 91 elapsed 1584.0 free GiB 135.6 Conjectures.MathEncyclopedia.TunnellConverseOdd.GridCoords 9.562
+2026-12-28T15:18:12Z PROGRESS 76 / 91 elapsed 1593.9 free GiB 135.59 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspLimit 9.922
+2026-12-28T15:18:20Z PROGRESS 77 / 91 elapsed 1601.5 free GiB 135.59 Conjectures.MathEncyclopedia.TunnellConverseOdd.Bridge 7.656
+2026-12-28T15:18:30Z PROGRESS 78 / 91 elapsed 1611.8 free GiB 135.59 Conjectures.MathEncyclopedia.TunnellConverseOdd.DiscDirichlet 10.204
+2026-12-28T15:18:41Z PROGRESS 79 / 91 elapsed 1622.1 free GiB 135.59 Conjectures.MathEncyclopedia.TunnellConverseOdd.FareyBoundary 10.343
+2026-12-28T15:18:50Z PROGRESS 80 / 91 elapsed 1631.9 free GiB 135.59 Conjectures.MathEncyclopedia.TunnellConverseOdd.GridCharacter 9.828
+2026-12-28T15:19:07Z PROGRESS 81 / 91 elapsed 1648.9 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.CurveLFunction 17.0
+2026-12-28T15:19:17Z PROGRESS 82 / 91 elapsed 1658.6 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspEdges 9.657
+2026-12-28T15:19:27Z PROGRESS 83 / 91 elapsed 1668.7 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.DiscFourier 10.125
+2026-12-28T15:19:37Z PROGRESS 84 / 91 elapsed 1678.5 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.GridIdentity 9.843
+2026-12-28T15:19:47Z PROGRESS 85 / 91 elapsed 1688.3 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.CentralValue 9.782
+2026-12-28T15:19:57Z PROGRESS 86 / 91 elapsed 1698.1 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspAverage 9.765
+2026-12-28T15:20:05Z PROGRESS 87 / 91 elapsed 1706.9 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspIntegral 8.797
+2026-12-28T15:20:15Z PROGRESS 88 / 91 elapsed 1716.8 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspSymbol 9.86
+2026-12-28T15:20:25Z PROGRESS 89 / 91 elapsed 1726.5 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.ConverseReduction 9.781
+2026-12-28T15:20:35Z PROGRESS 90 / 91 elapsed 1736.2 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.CuspCentral 9.656
+2026-12-28T15:20:44Z PROGRESS 91 / 91 elapsed 1745.8 free GiB 135.58 Conjectures.MathEncyclopedia.TunnellConverseOdd.CountsCentral 9.563
+2026-12-28T15:20:44Z Finished 91 of 91 failed 0 elapsed 1745.8 reason queue exhausted
+PASS exact reconstruction from both original templates.
+PASS only Mathlib is imported by the baseline. The probe directly applies both results.
+Source SHA256 dd9db34db0e921a3778e179d180885743e71de9946a4048fc2653aff4499ab03  audit/FrozenBaseline.lean
+Source SHA256 72047e54ce6706a182e5ef97643dfce68aa70945106cc20f2e0467315eb91244  standalone/TunnellBoth.lean
+Source SHA256 f566c70a598988f628a43a8e8f4b2dcc38e35211408f5062214a541b700b3104  audit/ElaboratedTargets.lean
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+OpenAI math 25d68c071b4859f800ddbe07a3d51f37830104d2
+Strict Lean check audit/FrozenBaseline.lean exit 0
+'Conjectures.MathEncyclopedia.TunnellConverseOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.MathEncyclopedia.TunnellConverseEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strict Lean check standalone/TunnellBoth.lean exit 0
+'TunnellElaboratedTargets.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellElaboratedTargets.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strict Lean check audit/ElaboratedTargets.lean exit 0
+PASS both fresh proof terms inhabit the original Mathlib-only propositions.

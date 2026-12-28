@@ -1,0 +1,36 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source SHA256 5a36f2cfa92681abc93578096d340e00c37d753f88c68f6c0eb3ec4b83f8b847  audit/ValueFormula.lean
+Compiled text SHA256 5a36f2cfa92681abc93578096d340e00c37d753f88c68f6c0eb3ec4b83f8b847  TunnellValues.ValueFormula
+Source SHA256 9ceeee78633b39b5bf096e67ea9f63bf6ec2f3d28b67a64f7f98eaed96b06881  audit/DiscreteValues.lean
+Compiled text SHA256 9ceeee78633b39b5bf096e67ea9f63bf6ec2f3d28b67a64f7f98eaed96b06881  TunnellValues.DiscreteValues
+Project sources SHA256 6ba620cae77645a22b324d890d8c64f276b45f215900b87ce6a70b9c9dab15ef
+Module list SHA256 27ab3bb9ca7fce43087f9a4557abf80ee71c2fba7e0b2be0fd2e8c4d0ce92b9f
+Replay source SHA256 61d33a113878482f212f19c87ba1426ec8cb7e0ab4cbfee0926d3c40b7248883
+Driver SHA256 643c30a6d80e5ff68a359a97d52b9beac7a218a80257d2a68b864de0210af028
+'TunnellValues.discrete_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellValues.central_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellValues.below_gap_iff_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean TunnellValues.DiscreteValues exit 0
+'rawOddValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rawEvenValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.MathEncyclopedia.TunnellConverseOdd.discGauss_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.MathEncyclopedia.TunnellConverseOdd.CurveAnalytic.positive_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.MathEncyclopedia.TunnellConverseOdd.tunnell_value_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS strict Lean TunnellValues.ValueFormula exit 0
+Replayed 1 of 109 through Conjectures.MathEncyclopedia.TunnellConverseOdd.ThetaModularity
+Replayed 2 of 109 through Conjectures.MathEncyclopedia.TunnellConverseOdd.CMForm
+Replayed 3 of 109 through Conjectures.MathEncyclopedia.TunnellConverseOdd.CMFricke
+Replayed 100 of 109 through Conjectures.MathEncyclopedia.TunnellConverseOdd.GaussPhase
+Replayed 109 of 109 through TunnellValues.ValueFormula
+PASS direct kernel dependency walk from 3942 theorem entries over 87245 constants. Axioms [propext, Classical.choice, Quot.sound].
+Duplicate theorem bodies rechecked under temporary names 1.
+PASS kernel replay on Mathlib. Modules 109, declarations 4634, theorem constants 3942, unsafe or partial skipped 5, theorems skipped 0, new axioms 0.
+PASS unchanged import and supplemental objects SHA256 1ac6c88d92dd4f5fce74e10a8eb0fb7f2f970bb74e19a41be4dce04ea0a3f4ca
+PASS strict supplemental build, full local dependency replay and the eight expected axiom lists.

@@ -1,0 +1,9 @@
+Source SHA256 1e5a669d113b873ad974c89f77fa34f5d46c3cab731647f121795605079b073e  standalone/RankParity.lean
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+OpenAI math 25d68c071b4859f800ddbe07a3d51f37830104d2
+'TunnellParity.rank_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellParity.counts_iff_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellParity.triangle_iff_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strict Lean check RankParity.lean exit 0
+PASS all expected theorem names and exactly the three standard axioms.

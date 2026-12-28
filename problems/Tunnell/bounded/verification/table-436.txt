@@ -1,0 +1,27 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source SHA256 51f4b68691b6bcec73b3155184b4a05c89ea0169c0baec9e45cda7d506bb6fcf  standalone/Witness.lean
+Source SHA256 2682919def0cd3bd6573624fd0a66b57fa71898993ab6f73759a449a540ef980  standalone/PackedCounts.lean
+Source SHA256 11e93d9ce2490408561fea8fce3dd3f33057a624fe25aa8766aa8545a7422838  standalone/FiniteCriterion.lean
+Source SHA256 91ccf0d585c4a50d5a563af6c2fb3ba8a1f966540301b36008829e3ca716e87c  audit/FiniteTenThousand.lean
+Source SHA256 1ea1f26c1bf3e20bf18bb03da873e8632d31f6acfb6de0c6ad4cf56fcdd46f4b  standalone/TableFactor.lean
+Source SHA256 06fbd881f9701582bf8f9b397ed71ab00692875c8e901c0c78ceec72cd9c1a40  standalone/TableChunks.lean
+Source SHA256 ef7a48dcc7353cffe43ec801822f262ebd357a8dd3e316bf5f11c5bb999699fe  standalone/CertifiedTable.lean
+Source SHA256 a4c293b496acf2b334f6877ddb3c5ef6c442f1a63fc5e609f4f35a67e4e84580  audit/TableTenThousand.lean
+Source SHA256 a1280afd3c2f205a7dbf7fc73023b4df9c2108de7ecc13d93b60622097e23556  audit/CheckTableOutputs.lean
+'TunnellTable.factor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean standalone/TableFactor.lean exit 0
+'TunnellTable.checkedBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellTable.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean standalone/TableChunks.lean exit 0
+'TunnellTable.result_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellTable.total_of_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellTable.reduction_matters' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean standalone/CertifiedTable.lean exit 0
+'TunnellTable.lookup_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellTable.lookup_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellTable.lookup_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean audit/TableTenThousand.lean exit 0
+PASS certified lookup for 10000 positive inputs. Exactly 5742 results with correct rational sides.
+PASS 10002 executable outputs with exact agreement on every numerator and denominator.
+Output SHA256 b4e1f208d042ec513173fe457840e532e313452515ab83de18a0c0fcba2c75ac

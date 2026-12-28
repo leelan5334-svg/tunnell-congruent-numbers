@@ -1,0 +1,383 @@
+{
+  "CMForm.lean": {
+    "base": "5e17e9a3b7c46f5ceeebd35ff64ceff7672dc52a5a3a2cc797339542c8894075",
+    "changes": [
+      [
+        760,
+        761,
+        "    rw [← SlashAction.slash_mul, sub_eq_add_neg, SlashAction.add_slash, SlashAction.neg_slash]\n"
+      ]
+    ],
+    "result": "363cd61fc7c759655b303f51eefd0e2ed967289f7cdc4599a53659c6835a4cbb"
+  },
+  "CMFricke.lean": {
+    "base": "89b33b33639ab860000b4009c0082551f303db96bdbf3b215a9b36c79a34e422",
+    "changes": [
+      [
+        181,
+        182,
+        "    change (((1 : ℤ) : ℝ) : ℂ) * (τ : ℂ) + (((0 : ℤ) : ℝ) : ℂ) = (τ : ℂ)\n    norm_num\n"
+      ],
+      [
+        807,
+        808,
+        "  rw [ModularForm.L]\n"
+      ]
+    ],
+    "result": "6ce1af5eb23140d7c2571a4736b128ec60ff6eaa06d7b076c064b0d63c374468"
+  },
+  "CMTwist.lean": {
+    "base": "fdd7a8797e432705d31c696d9266bb8f56ba2305331697ddb82e8bd26a512ebe",
+    "changes": [
+      [
+        162,
+        163,
+        "      MonoidHom.coe_coe, IsUnit.unit_spec, map_natCast]\n"
+      ],
+      [
+        186,
+        186,
+        "lemma primitive_gauss_nonzero {N : ℕ} [NeZero N] {χ : DirichletCharacter ℂ N}\n    (hχ : χ.IsPrimitive) : gaussSum χ ZMod.stdAddChar ≠ 0 := by\n  intro h\n  have hz : ZMod.dft (χ : ZMod N → ℂ) = 0 := by\n    funext k\n    rw [hχ.fourierTransform_eq_inv_mul_gaussSum, h, mul_zero]\n    rfl\n  have hzero : (χ : ZMod N → ℂ) = 0 := ZMod.dft.injective (hz.trans (map_zero _).symm)\n  have h1 := congrFun hzero 1\n  simp at h1\n\n"
+      ],
+      [
+        189,
+        195,
+        "  exact primitive_gauss_nonzero hprim\n"
+      ],
+      [
+        1066,
+        1067,
+        "  rw [ModularForm.L]\n"
+      ]
+    ],
+    "result": "31c4cb1d441ccdf7e367f08f828271ad9fd4ea69159f3e9a329ed658e64e399b"
+  },
+  "CentralCriterion.lean": {
+    "base": "f6206cfd25d0e80705a059ece285e969d5f507496bd1f266dacf3b1e34d2c74e",
+    "changes": [
+      [
+        34,
+        35,
+        "  rw [ModularForm.L,Complex.Gammaℂ_one]\n"
+      ]
+    ],
+    "result": "7322d63dc2f2f3f7943cf2bb56b7d1cf295844bb7367740030c397f858990ad9"
+  },
+  "CuspCentral.lean": {
+    "base": "3c78d48d1cb252b418b3391ce95d73c8f20e00c89f9612c148b0e3455e88d094",
+    "changes": [
+      [
+        51,
+        52,
+        "  rw [ModularForm.L,hP.completed_average f hf,\n"
+      ]
+    ],
+    "result": "6ce867189d52377f30e6cfa6bee3621971e9464c3e032f17b358c5309a534bf9"
+  },
+  "CuspEdges.lean": {
+    "base": "d9a122db79fc99a492e54d6a8da7d037dea9b27c86c2aa126ba9549b671f1b73",
+    "changes": [
+      [
+        24,
+        26,
+        "      change (g.val * (g'⁻¹).val) 1 0 = _\n      rw [Matrix.mul_apply,Fin.sum_univ_two,SpecialLinearGroup.SL2_inv_expl]\n      change g 1 0 * g' 1 1 + g 1 1 * (-g' 1 0) = _\n"
+      ],
+      [
+        40,
+        41,
+        "  change (g.val * !![(0:ℤ), -1; 1, 0]) i 0 = _\n  simp [Matrix.mul_apply,Fin.sum_univ_two]\n"
+      ]
+    ],
+    "result": "36d09c52a6bc705f273273c9c29d42b9ef580c57bcc6b8bccb790ca3f8f1f85a"
+  },
+  "CuspPrimitive.lean": {
+    "base": "69639ef284ffecbfe9af0c4974af86a56c4cec5f5c07ab08fbc5358b8e1cf442",
+    "changes": [
+      [
+        2,
+        2,
+        "import Mathlib.Analysis.Complex.RemovableSingularity\n"
+      ],
+      [
+        45,
+        46,
+        "  have hd := (Complex.differentiableOn_dslope (Metric.ball_mem_nhds (0:ℂ) one_pos)).mpr hf\n"
+      ]
+    ],
+    "result": "1e30a49b04579336c8d76e1710c921e1876c2a22b9062b81dcb1542a05e3a182"
+  },
+  "DiscDirichlet.lean": {
+    "base": "4330184a117f57936e914d5d150343898873a022bdb5e50ebea9eb0224ec53e4",
+    "changes": [
+      [
+        115,
+        116,
+        "      MonoidHom.coe_coe,IsUnit.unit_spec,map_intCast,← Int.cast_one,\n"
+      ],
+      [
+        127,
+        132,
+        "  exact primitive_gauss_nonzero (discDirichlet_primitive n)\n"
+      ]
+    ],
+    "result": "61434f92d87deba93703d7ce7b68ad8abc3486e6bfa4e26f783f037cca714604"
+  },
+  "FareyBasic.lean": {
+    "base": "d7e4d7e158fc63752a07b6c06c3880d0b3bd112daca1c5cf0e360f0222f10c25",
+    "changes": [
+      [
+        105,
+        106,
+        "  | h n ih =>\n"
+      ]
+    ],
+    "result": "b051965baed6e6c4a8638d30c25a962c266fe0867796ddd2af85b45587c38a44"
+  },
+  "GenusChar.lean": {
+    "base": "ed0c16b4056dcc579a839a6f2e8be8a112cefb19f5992430e826e2d3cb4c0f42",
+    "changes": [
+      [
+        2,
+        2,
+        "\n/- Adapted from Mathlib fc4f59e5, RingTheory/DedekindDomain/Factorization,\n   Apache-2.0, to supply the representative lemma on this older version. -/\nsection\nopen scoped nonZeroDivisors\nopen IsDedekindDomain\nvariable {R : Type*} [CommRing R] [IsDedekindDomain R]\n\n/-- In a Dedekind domain, every ideal class contains an integral ideal coprime to a given nonzero\nideal `J`. -/\ntheorem ClassGroup.exists_mk0_eq_and_isCoprime (C : ClassGroup R) {J : Ideal R} (hJ : J ≠ ⊥) :\n    ∃ I : (Ideal R)⁰, mk0 I = C ∧ IsCoprime (I : Ideal R) J := by\n  simp only [Ideal.isCoprime_iff_sup_eq]\n  obtain rfl | hJ_ne := eq_or_ne J ⊤\n  · obtain ⟨I, rfl⟩ := mk0_surjective C\n    exact ⟨I, rfl, by simp⟩\n  obtain ⟨I₀, hI₀⟩ := mk0_surjective C⁻¹\n  have hI₀_nz := nonZeroDivisors.coe_ne_zero I₀\n  obtain ⟨a, ha⟩ := exists_sup_span_eq (Ideal.mul_le_left : I₀.1 * J ≤ I₀) (mul_ne_zero hI₀_nz hJ)\n  have ha₀ : a ≠ 0 := by\n    intro rfl\n    exact hJ_ne (mul_left_cancel₀ hI₀_nz (by simpa using ha))\n  obtain ⟨I, hI⟩ := Ideal.dvd_iff_le.mpr (le_sup_right.trans_eq ha)\n  rw [hI, ← Ideal.mul_sup, mul_eq_left₀ hI₀_nz, Ideal.one_eq_top, sup_comm] at ha\n  refine ⟨⟨I, mem_nonZeroDivisors_of_ne_zero ?_⟩, ?_, ha⟩\n  · contrapose! ha\n    rw [ha]\n    change (⊥ : Ideal R) ⊔ J ≠ ⊤\n    rwa [bot_sup_eq]\n  · rw [← inv_inv C, ← hI₀]\n    exact mk0_eq_mk0_inv_iff.mpr ⟨a, ha₀, by rw [mul_comm, ← hI]⟩\nend\n"
+      ],
+      [
+        502,
+        503,
+        "  | h m ih =>\n"
+      ],
+      [
+        988,
+        989,
+        "  have hSfin : S.Finite := Ideal.finite_setOfPred_absNorm_eq m\n"
+      ]
+    ],
+    "result": "f994c55d723383b8f51bd3ea5331302041362ceb994521ad8df311aeb96890cd"
+  },
+  "GenusTheory.lean": {
+    "base": "132ea0f081b1000332cd050952ba947eb45fa00cba538344d97f3505f4978621",
+    "changes": [
+      [
+        171,
+        172,
+        "  | h k ih =>\n"
+      ],
+      [
+        1466,
+        1466,
+        "private lemma genus_square_kernel {G : Type*} [CommGroup G] (u : G →* G)\n    (hu : ∀ x, u x = x ^ 2) (f : G →* ℤˣ) : u.range ≤ f.ker := by\n  rintro _ ⟨x,rfl⟩\n  change f (u x) = 1\n  rw [hu,map_pow]\n  rcases Int.units_eq_one_or (f x) with h|h <;> simp [h]\n\nset_option maxHeartbeats 900000 in\n"
+      ],
+      [
+        1517,
+        1522,
+        "      QuotientGroup.lift sqHom.range (genusChar n (eOf v) (heOf_dvd v))\n        (genus_square_kernel sqHom (fun _ => rfl) _)\n"
+      ],
+      [
+        1564,
+        1565,
+        "            have hunion_v : (Sv ∩ Sw) ∪ (Sv \\ Sw) = Sv := by ext x; simp; tauto\n"
+      ],
+      [
+        1580,
+        1581,
+        "              have hunion_v : (Sv ∩ Sw) ∪ (Sv \\ Sw) = Sv := by ext x; simp; tauto\n"
+      ]
+    ],
+    "result": "dedcbeef6fd95a3f3e16e8030f55830c6a7ee43d73a678a3cf802c181296dac5"
+  },
+  "GrossRamified.lean": {
+    "base": "fef568a92dfbdd41cd29641ae9dd3c72dce4d8a1c6045209976661be51e24ced",
+    "changes": [
+      [
+        61,
+        62,
+        "  | h e ih =>\n"
+      ]
+    ],
+    "result": "1056a2a0e244d9e50fc6923db86a949d1c87cb24e9cbb28f30998f2fd8c052a7"
+  },
+  "GrossShell.lean": {
+    "base": "7f215735a9bdaaba3ddda53227cddebfc94619c2d766f10eb47ccda535d50ff1",
+    "changes": [
+      [
+        115,
+        116,
+        "      (Ideal.finite_setOfPred_absNorm_eq t).subset (fun _ h => h.1)\n"
+      ]
+    ],
+    "result": "576aca4fe398a731c6b349901ecfcdcac7252f4fee9f27eec664deccfcf11f65"
+  },
+  "GrossSignCount.lean": {
+    "base": "701cd22f3d7b9fe17d1755b6cfae5d77ccf861e8e7bf329d27bee6108ba50df4",
+    "changes": [
+      [
+        86,
+        87,
+        "  have hcb : h.Coprime b := by\n    by_cases hb : b = 0\n    · simp [h,g,hb,Nat.div_self hdp]\n    · exact Nat.coprime_div_gcd_of_squarefree hs hb\n"
+      ]
+    ],
+    "result": "29a614debe3b7fc31dd767c1d330bf6623a191aa44a81041e3703db92470f32f"
+  },
+  "GrossThirteen.lean": {
+    "base": "e5cbe0bd91e4b0011c3ebff9e05cbcc7ac69cd077af0281f68b69e041a8a091b",
+    "changes": [
+      [
+        174,
+        174,
+        "    rw [show (fun b => decide (p b = true)) = p by funext b; simp]\n"
+      ]
+    ],
+    "result": "c01f41f3bf17d2124678e8d9be8496af9297a3e3d8106c20b32f4ca02cd0b5d7"
+  },
+  "GrossTorsor.lean": {
+    "base": "1221fde75eced65b8e8e4d1472513fd158382a6dabc6fbfa38e016e8a08d02b1",
+    "changes": [
+      [
+        6,
+        6,
+        "\nset_option maxHeartbeats 3000000\n"
+      ],
+      [
+        1277,
+        1277,
+        "private theorem exists_class_of_action {k : OrderKind} {n : ℕ} [Fact (IsTunnellN n)]\n    (hm : OrderMatches k n) (p : EmbPt k n) (y : EmbOrb k n) (𝔞 : Ideal (QuadRing n))\n    (ho : Odd (Ideal.absNorm 𝔞)) (h : idealActPt hm 𝔞 ho p = y) :\n    ∃ C : ClassGroup (QuadRing n), classAct hm C (Quotient.mk (embSetoid k n) p) = y := by\n  have hne : 𝔞 ≠ ⊥ := fun h0 => Nat.not_odd_zero (by rw [h0, Ideal.absNorm_bot] at ho; exact ho)\n  let A : (Ideal (QuadRing n))⁰ := ⟨𝔞, mem_nonZeroDivisors_of_ne_zero hne⟩\n  have hmk : idealAct hm 𝔞 ho (Quotient.mk (embSetoid k n) p) = idealActPt hm 𝔞 ho p := rfl\n  exact ⟨ClassGroup.mk0 A, (classAct_eq_idealAct hm (𝔞 := A) ho _).trans (hmk.trans h)⟩\n\n"
+      ],
+      [
+        1287,
+        1290,
+        "  refine exists_class_of_action hm ⟨a, ⟨α, hα⟩⟩ _ 𝔞 h𝔞_odd ?_\n"
+      ]
+    ],
+    "result": "fc949b9b05830a7d306ee2d8646caa330af7ea0d0f54d590144fcf9ca6200260"
+  },
+  "GrossWeights.lean": {
+    "base": "6bc2d1a74c0475192758088da2272f4c2be6bc75210f71bec57899ac4e6d8264",
+    "changes": [
+      [
+        153,
+        154,
+        "  have hcb : h.Coprime b := Nat.coprime_div_gcd_of_squarefree (oddPart_squarefree hn.out) hb.ne'\n"
+      ]
+    ],
+    "result": "69648707c2eff243faa82821336dafff265da860595177733adfb42a2870097e"
+  },
+  "HurwitzOrders.lean": {
+    "base": "da2ee3e0fad7b0864ea3bfc79a8ebc9695791421388dc1c496fab7266c64dc3e",
+    "changes": [
+      [
+        208,
+        208,
+        "  have hp : (fun y => decide (p y = true)) = p := by\n    funext y\n    cases p y <;> rfl\n  rw [hp]\n"
+      ]
+    ],
+    "result": "b40c0c56af1163e959a3e53937a9be0642bc8ce4c704cb4c1b52b4539e0b55eb"
+  },
+  "QuadInt.lean": {
+    "base": "c505428fb5a61d510b48a2633e1bc9076a96cdd15b742247affc23d968b6570c",
+    "changes": [
+      [
+        223,
+        224,
+        "  rw [Ideal.absNorm_span_singleton]\n  exact congrArg Int.natAbs (Algebra.norm_quadraticAlgebra_apply\n    (a := quadA n) (b := quadB n) x)\n\nlemma quad_absNorm_eq_card (J : Ideal (QuadRing n)) :\n    Ideal.absNorm J = Nat.card (QuadRing n ⧸ J) := rfl\n"
+      ],
+      [
+        615,
+        616,
+        "  rw [quad_absNorm_eq_card, ← ker_evalModP_eq_idealOfRoot p r hr]\n"
+      ],
+      [
+        725,
+        726,
+        "      rw [← quad_absNorm_eq_card, hk_eq]\n"
+      ],
+      [
+        1328,
+        1329,
+        "      rw [← hker_eq, quad_absNorm_eq_card,\n"
+      ],
+      [
+        1357,
+        1359,
+        "  have hfa : Sa.Finite := Ideal.finite_setOfPred_absNorm_eq a\n  have hfb : Sb.Finite := Ideal.finite_setOfPred_absNorm_eq b\n"
+      ]
+    ],
+    "result": "d25046fa96fd11f4076daf4c75a1aa96bd06cd0c1b963fbe8e48910a0c5b2ccb"
+  },
+  "ThetaModularity.lean": {
+    "base": "634875f6a11a9d42f7176734ec55ddb918ceb7918ec5f9857a4021c249b11ae6",
+    "changes": [
+      [
+        351,
+        352,
+        "  change (((0 : ℤ) : ℝ) : ℂ) * (τ : ℂ) + (((1 : ℤ) : ℝ) : ℂ) = 1\n  norm_num\n"
+      ],
+      [
+        354,
+        355,
+        "  change (((1 : ℤ) : ℝ) : ℂ) * (τ : ℂ) + (((0 : ℤ) : ℝ) : ℂ) = (τ : ℂ)\n  norm_num\n"
+      ],
+      [
+        453,
+        455,
+        "  · simp only [igusaAct, Matrix.SpecialLinearGroup.coe_mul]\n    simp [ModularGroup.T, Matrix.mul_apply, Fin.sum_univ_two]\n  · simp only [igusaAct, Matrix.SpecialLinearGroup.coe_mul]\n    simp only [ModularGroup.T, Matrix.mul_apply,\n"
+      ],
+      [
+        456,
+        457,
+        "      Matrix.cons_val_zero, Matrix.cons_val_one, mul_one]\n"
+      ],
+      [
+        467,
+        469,
+        "  · simp only [igusaAct, Matrix.SpecialLinearGroup.coe_mul]\n    simp [ModularGroup.S, Matrix.mul_apply, Fin.sum_univ_two]\n  · simp only [igusaAct, Matrix.SpecialLinearGroup.coe_mul]\n    simp only [ModularGroup.S, Matrix.mul_apply,\n"
+      ],
+      [
+        470,
+        471,
+        "      Matrix.cons_val_zero, Matrix.cons_val_one, mul_one, mul_zero, mul_neg, add_zero]\n"
+      ],
+      [
+        486,
+        487,
+        "  simp only [igusaPsi, igusaAct, Matrix.SpecialLinearGroup.coe_mul]\n  simp only [ModularGroup.T,\n"
+      ],
+      [
+        500,
+        501,
+        "  simp only [igusaPsi, igusaAct, Matrix.SpecialLinearGroup.coe_mul]\n  simp only [ModularGroup.S,\n"
+      ],
+      [
+        590,
+        591,
+        "    simp only [Matrix.SpecialLinearGroup.coe_mul]\n    simp only [ModularGroup.T, Matrix.mul_apply,\n"
+      ],
+      [
+        660,
+        661,
+        "    simp only [Matrix.SpecialLinearGroup.coe_mul]\n    simp only [ModularGroup.S, Matrix.mul_apply,\n"
+      ]
+    ],
+    "result": "424f3bbcf762bbe3bb209e201fd46a918cceae2e6f4b657222d3770884dacb99"
+  },
+  "CompatQuadratic.lean": {
+    "base": "de5066233bd21128e8b984e72ef0aedc15894ad58e75ec26d43e8dbc50341a71",
+    "changes": [
+      [
+        313,
+        315,
+        "  have h : IsDomain (QuadraticAlgebra ℤ a b) ↔ IsField (QuadraticAlgebra ℚ a b) := by\n    refine ⟨fun _ ↦ (IsFractionRing.toField (QuadraticAlgebra ℤ a b)).toIsField _, fun h ↦ ?_⟩\n    let := h.toField\n    exact IsDomain.of_faithfulSMul _ (QuadraticAlgebra ℚ a b)\n  simp [h, isField_iff_not_isSquare_discr, discr_intCast]\n"
+      ],
+      [
+        360,
+        361,
+        "    have hm (x : ℤ) : x ^ 2 % 2 = x % 2 := by\n      rw [sq, Int.mul_emod]\n      rcases Int.emod_two_eq_zero_or_one x with he|he <;> rw [he] <;> norm_num\n    simp [discr_def, Int.sub_emod, Int.mul_emod, Int.add_emod, hm]\n"
+      ],
+      [
+        443,
+        444,
+        "  have criterion : IsIntegralClosure (QuadraticAlgebra ℤ a b) ℤ (QuadraticAlgebra ℚ a b) ↔\n      ∀ x : QuadraticAlgebra ℚ a b, IsIntegral ℤ x ↔\n        ∃ y : QuadraticAlgebra ℤ a b, algebraMap _ _ y = x :=\n    ⟨fun _ _ ↦ IsIntegralClosure.isIntegral_iff,\n      fun h ↦ ⟨FaithfulSMul.algebraMap_injective _ _, fun {x} ↦ h x⟩⟩\n  rw [criterion]\n"
+      ]
+    ],
+    "result": "721dc8e1a4e1390b1ae80ebc165fb1d6e21af5f306a40542e9c17b34e492698a"
+  }
+}

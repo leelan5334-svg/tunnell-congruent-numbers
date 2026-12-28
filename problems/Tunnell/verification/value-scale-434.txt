@@ -1,0 +1,78 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Source SHA256 234b7571d75093fbd626ee88855f343b3775170ce50307ab49ca9ada69500451  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/GaussThetaSplit.lean
+Compiled text SHA256 234b7571d75093fbd626ee88855f343b3775170ce50307ab49ca9ada69500451  TunnellValues.GaussThetaSplit
+Source SHA256 4e1c79a7b9a1aefaa3c7f4373f0f861ce5858e99d7ca0c27c6af1214ac0500fb  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/GaussThetaLimit.lean
+Compiled text SHA256 719df9d3453db5213428751a230207e8e732fb049f25f1b683c1f8007293b674  TunnellValues.GaussThetaLimit
+Source SHA256 f1d36d2c57dbe4bb886cb323486c366aa1f1fcaaf483df70c000c59da4244e77  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/GaussReciprocity.lean
+Compiled text SHA256 68134b28dc35dd669ffd582256259946bb2748b73d65be23861747973c6d2ca6  TunnellValues.GaussReciprocity
+Source SHA256 57a784fa5fc306508535395443a50e045aa02bcb1216f26078a1ff704b15075a  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/GaussPhase.lean
+Compiled text SHA256 81e6eafc6fe3ab1ef23a61fce76f4e0d45a2c9a6a88d8bdcac300a7b51bccee4  TunnellValues.GaussPhase
+Source SHA256 c1694978a94d8e87dd7b78650b4e9fdcff3f331c1db1060616be214a09a8bc17  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/GaussProduct.lean
+Compiled text SHA256 c9b99d657733de5850147d84ad4a4f1e9daf57619555d87aba295a140420587c  TunnellValues.GaussProduct
+Source SHA256 285eb8c65796e811fc22aee1c30144ac40954538311f83528ea735bc968cf27c  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/GaussTwo.lean
+Compiled text SHA256 ba2bfd5fac7619b3028266b9a498dcd614f33c195e93d7db2b19b5e3384a8468  TunnellValues.GaussTwo
+Source SHA256 9311f0991e2846a8b4d29608d1920cbdf364b4e1d83b8c73bcceb73e2522b252  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/GaussSquarefree.lean
+Compiled text SHA256 92c4f15df78005473f490e21c495a96f52ad315f3c10b3bf1b9c5c6a38bc84e6  TunnellValues.GaussSquarefree
+Source SHA256 5c14160f2a9dc6cea412b478f2c66abbfc52f02114cc9589646fb910d63cbc45  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/GaussDiscriminant.lean
+Compiled text SHA256 8c412fc5a3bd840d4bc2b0f26ee0de7f9302bed70b7488088fa148c2fed3f107  TunnellValues.GaussDiscriminant
+Source SHA256 30195a42c9b7d538b1fcf2f20b25284e7d35b39b108d8ab33ec060a595ef8a6d  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/PeriodReflection.lean
+Compiled text SHA256 30195a42c9b7d538b1fcf2f20b25284e7d35b39b108d8ab33ec060a595ef8a6d  TunnellValues.PeriodReflection
+Source SHA256 050ac7ebe29d679a4ef155caad958f6abe79496b67dc67151f735789bbb8daba  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/PeriodFricke.lean
+Compiled text SHA256 050ac7ebe29d679a4ef155caad958f6abe79496b67dc67151f735789bbb8daba  TunnellValues.PeriodFricke
+Source SHA256 ea858f690294aafb834a05b690865b70752f5992cecfe56ed2ebf46a9d7c1098  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/PeriodNormalization.lean
+Compiled text SHA256 942642c83158d87d50a438a53a5a0ec293cd55c5183fd14b64543e61c2b99226  TunnellValues.PeriodNormalization
+Source SHA256 8ee66e9827b9587eb0a9da02748c13aff058cdad9bae1e5b4b62893fb4d7ba92  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/CentralMagnitude.lean
+Compiled text SHA256 5c86503d612f9033452a06bbe97eff66d7de7675bdd656cb7912705ffaf49e2b  TunnellValues.CentralMagnitude
+Source SHA256 5c5d7567ed892c1d6701a8b3fd1f78c916b3a2e9c48487ac7ed630ab5a26fbaa  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/CentralFormula.lean
+Compiled text SHA256 73f0efc51378350f41ec26e487d65e904af5f24a4a987b3077b4daa9ca21c076  TunnellValues.CentralFormula
+Source SHA256 8927b435a357fdb2e37b4317050930a047c0efd74bc091dc0311cc192941f4cd  lean/Conjectures/MathEncyclopedia/TunnellConverseOdd/CentralPositivity.lean
+Compiled text SHA256 987c773124dcce62570e22c35a17927d21ef0ddc46f2a0db3028c52c2598e718  TunnellValues.CentralPositivity
+Source SHA256 5a36f2cfa92681abc93578096d340e00c37d753f88c68f6c0eb3ec4b83f8b847  audit/ValueFormula.lean
+Compiled text SHA256 2bb7106dd8721b21a004ba3f7cca3753d28e5529ba7232750880cae191cd8b01  TunnellValues.ValueFormula
+Source SHA256 9ceeee78633b39b5bf096e67ea9f63bf6ec2f3d28b67a64f7f98eaed96b06881  audit/DiscreteValues.lean
+Compiled text SHA256 4247b53c1eb42d9cd40e39552b6ab26aae5ae0f47581cf36f66738f073183235  TunnellValues.DiscreteValues
+Project sources SHA256 0d27c560dd9b4170ee42887a3509a9ee04b0c9578e729702e733d60222e4bb66
+Module list SHA256 49ccfedc95460a8c364bce1be5931546e30a5ca9805709ab7cb026f990a8f04f
+Replay source SHA256 61d33a113878482f212f19c87ba1426ec8cb7e0ab4cbfee0926d3c40b7248883
+Driver SHA256 643c30a6d80e5ff68a359a97d52b9beac7a218a80257d2a68b864de0210af028
+PASS strict Lean TunnellValues.GaussThetaSplit exit 0
+PASS strict Lean TunnellValues.GaussThetaLimit exit 0
+PASS strict Lean TunnellValues.GaussReciprocity exit 0
+PASS strict Lean TunnellValues.GaussPhase exit 0
+PASS strict Lean TunnellValues.GaussSquarefree exit 0
+PASS strict Lean TunnellValues.GaussProduct exit 0
+PASS strict Lean TunnellValues.GaussTwo exit 0
+PASS strict Lean TunnellValues.GaussDiscriminant exit 0
+PASS strict Lean TunnellValues.PeriodFricke exit 0
+PASS strict Lean TunnellValues.PeriodReflection exit 0
+PASS strict Lean TunnellValues.PeriodNormalization exit 0
+PASS strict Lean TunnellValues.CentralMagnitude exit 0
+PASS strict Lean TunnellValues.CentralFormula exit 0
+PASS strict Lean TunnellValues.CentralPositivity exit 0
+'TunnellValues.discrete_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellValues.central_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellValues.below_gap_iff_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean TunnellValues.DiscreteValues exit 0
+'rawOddValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rawEvenValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.MathEncyclopedia.TunnellConverseOdd.discGauss_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.MathEncyclopedia.TunnellConverseOdd.CurveAnalytic.positive_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.MathEncyclopedia.TunnellConverseOdd.tunnell_value_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS strict Lean TunnellValues.ValueFormula exit 0
+Replayed 1 of 110 through Conjectures.MathEncyclopedia.TunnellConverseOdd.ThetaModularity
+Replayed 2 of 110 through Conjectures.MathEncyclopedia.TunnellConverseOdd.CMForm
+Replayed 3 of 110 through Conjectures.MathEncyclopedia.TunnellConverseOdd.CMFricke
+Replayed 100 of 110 through TunnellValues.GaussTwo
+Replayed 110 of 110 through TunnellValues.ValueFormula
+PASS direct kernel dependency walk from 4070 theorem entries over 86669 constants. Axioms [propext, Classical.choice, Quot.sound].
+Duplicate theorem bodies rechecked under temporary names 0.
+PASS kernel replay on Mathlib. Modules 110, declarations 4787, theorem constants 4070, unsafe or partial skipped 4, theorems skipped 0, new axioms 0.
+PASS unchanged import and supplemental objects SHA256 1c734a13c6dd2430bbe33ab4b1d014b8d5d632de9f9f0a4e375630bf1fa21f8f
+PASS strict supplemental build, full local dependency replay and the eight expected axiom lists.

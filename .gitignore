@@ -1,0 +1,17 @@
+.build/
+.lake/
+.runtime/
+__pycache__/
+*.pyc
+*.olean*
+*.ilean
+*.ir
+*.o
+*.obj
+*.exe
+*.dll
+*.ndjson
+*.aux
+*.log
+*.out
+*.synctex.gz

@@ -1,0 +1,10 @@
+Prime classes for 1 <= n <= 1000000. All counts are for the original ternary forms.
+Odd case n=p, p prime, p mod 8 = 3. Rows 19653.
+Even case n=2p, p prime, p mod 8 = 5. Rows 10397.
+Odd case n=3p, p prime > 3, p mod 8 = 3. Rows 7174.
+Observed residues for n=p and n=2p: both counts are 4 mod 8. For n=3p: 2*T1-T2 is 8 mod 16.
+PASS count mismatch in all 37224 rows.
+PASS agreement with the million-bit census and 600 pairs of exact Lean counts.
+Indicator SHA256 fe21d7d300726b1ebc1608acc23289b896f4ddab6ca8475bd7256e97d245067f
+Compressed row table SHA256 4462b86ab4f6d154e2e9d6062c6d162e71c438b0abdbd404995571038d0220b6
+The record is a numerical cross-check only. The prime proofs do not use a count table.

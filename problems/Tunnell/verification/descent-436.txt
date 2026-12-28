@@ -1,0 +1,38 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Task descent
+Community modules 0, prior local modules 38, new local modules 3.
+Project sources SHA256 9a4540d6106275f938e1ad6001b5e410358d5ea8b78e0912a29859f82f4694d1
+Module order SHA256 9597845f22440505f137604d1b74b50517bf244ecbd5adde54ca73f8df3da4ff
+Kernel checker SHA256 61d33a113878482f212f19c87ba1426ec8cb7e0ab4cbfee0926d3c40b7248883
+Driver SHA256 fc9742d6af6fd4da091ce7756d41313f0c48136564692935b99734eae8540c91
+Local source SHA256 30eabc489e8650d43ad9345b0fdc4dd9267d65aaab374e82b1d39da980bc7a60  standalone/IntegerDescent.lean
+Local source SHA256 bada158723c2134b1732ad965e53f3b7aec383d0048db6caa9be44b995bcea5e  standalone/PositiveCounts.lean
+Local source SHA256 f2591e921a9fb65b84dcde255cbca42acf7a5e3c36e100e516001cc598f32e76  standalone/RemainingGoals.lean
+'TunnellDescent.triangle_iff_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellDescent.pairwise_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellDescent.split_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellDescent.finite_coefficients' depends on axioms: [propext]
+'TunnellDescent.odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellDescent.even_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict standalone.IntegerDescent exit 0
+'TunnellPositive.odd_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellPositive.even_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellPositive.counts_iff_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellPositive.positive_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellPositive.empty_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellPositive.split_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict standalone.PositiveCounts exit 0
+'TunnellDescent.split_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellDescent.tail_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellDescent.original_iff_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict standalone.RemainingGoals exit 0
+Replayed 1 of 41 through standalone.IntegerDescent
+Replayed 2 of 41 through Conjectures.MathEncyclopedia.TunnellConverseOdd.QuadInt
+Replayed 3 of 41 through Conjectures.MathEncyclopedia.TunnellConverseOdd.GenusChar
+Replayed 41 of 41 through standalone.RemainingGoals
+PASS direct kernel dependency walk from 2674 theorem entries over 78881 constants. Axioms [propext, Classical.choice, Quot.sound].
+Duplicate theorem bodies rechecked under temporary names 0.
+PASS kernel replay on Mathlib. Modules 41, declarations 3258, theorem constants 2674, unsafe or partial skipped 4, theorems skipped 0, new axioms 0.
+PASS unchanged objects SHA256 4abe9a84794fc189c06ad8c512a44564e12affa1910512abd7d4286fbf2862e6
+PASS The two residual existence statements are explicit conditions, not conclusions of this check.

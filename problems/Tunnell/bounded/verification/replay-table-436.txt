@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Mode table436
+Module list SHA256 cff27a65b2fb08c7d862447efac9f9ef0529cebe2a8d58d61a9c8a19d9055115
+Replay source SHA256 61d33a113878482f212f19c87ba1426ec8cb7e0ab4cbfee0926d3c40b7248883
+Replayed 1 of 8 through standalone.Witness
+Replayed 2 of 8 through standalone.PackedCounts
+Replayed 3 of 8 through standalone.FiniteCriterion
+Replayed 8 of 8 through audit.TableTenThousand
+PASS direct kernel dependency walk from 923 theorem entries over 11653 constants. Axioms [propext, Classical.choice, Quot.sound].
+Duplicate theorem bodies rechecked under temporary names 0.
+PASS kernel replay on Mathlib. Modules 8, declarations 1639, theorem constants 923, unsafe or partial skipped 6, theorems skipped 0, new axioms 0.

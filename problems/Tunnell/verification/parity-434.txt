@@ -1,0 +1,27 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Source SHA256 5bcf3feef081cf78b30492f8b241fb4b34d76f9ffb5b2c01eba184f5f3f9c935  standalone/ParityOrder.lean
+'TunnellParity.order_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean ParityOrder exit 0
+Source SHA256 1402ce982c22e93a6172bf0f7bea032a20168dd593aa021996d13be18b99abdd  standalone/ParityMellin.lean
+'TunnellParity.completed_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean ParityMellin exit 0
+Source SHA256 7a8a297cd1e54ae29e0ac30976b585b28e421fad123120c2e8cadc9ef4eaa703  standalone/ParitySigns.lean
+'TunnellParity.odd_fricke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellParity.even_fricke' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean ParitySigns exit 0
+Source SHA256 892960b9e1121824a8aa5214db5cecd7dcc2bda43a19cafa368c92bbcd4c0ad6  standalone/ParityFinite.lean
+'TunnellParity.finite_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean ParityFinite exit 0
+Source SHA256 3a907db83d392544670af9004d46607beb5e64f2919af145267b8432ad0a5745  standalone/ParityAnalytic.lean
+'TunnellParity.analytic_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellParity.order_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean ParityAnalytic exit 0
+Source SHA256 98adbf992f354036a63e8b9931e3106ca8ae118fd8d1fd1958eba708b5eef7e3  standalone/ParityConsequences.lean
+'TunnellParity.order_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellParity.counts_iff_order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellParity.rank_two_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellParity.rank_profile_of_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellParity.counts_iff_rank_two_of_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS strict Lean ParityConsequences exit 0
+PASS analytic order parity without BSD. Algebraic rank conclusions here take explicit hypotheses.

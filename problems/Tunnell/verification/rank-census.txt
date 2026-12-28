@@ -1,0 +1,16 @@
+PASS 553177 equal count tests and 446823 unequal count tests for inputs 1..1000000.
+Squarefree inputs 607926. Positive 332712, automatic 303979, nonautomatic 28733.
+PASS invariance under square factors and agreement with the first 10000 Lean outputs.
+Indicator SHA256 fe21d7d300726b1ebc1608acc23289b896f4ddab6ca8475bd7256e97d245067f
+Form 2,1,32 maximum 4148. Histogram SHA256 f00361e2dee4e9fb1d8ff33f36b2af32c15af86c4a04f8ba56ff9685ae04edee
+Form 2,1,8 maximum 8316. Histogram SHA256 d2a32ee1ae33a0766123c68b6b9cc86d93d67b99697d7ca84e3ea9678fe9e4d3
+Form 8,2,64 maximum 3904. Histogram SHA256 9c356289419ba2a0a4bc581eea42a1723b56263ccee62c0bf1580a9dbf3ed0b4
+Form 8,2,16 maximum 5712. Histogram SHA256 a78cec0d79d298a22065d8536afe0e4f566fc24ec59b8195a9ca5c1dab3c111c
+PASS direct Rust enumeration and Python packed multiplication agree on 4000004 coefficients.
+CN.rank source https://www.lmfdb.org/EllipticCurve/Q/CongruentNumbers?filename=CN.rank
+CN.rank SHA256 bc2df445347c0ee2fb714738359d27344da7ee04f20cb6b49509722c689e2d86
+Ranks 0..4 frequency [446823, 497599, 53153, 2394, 31].
+PASS all 1000000 public positive-rank tests, rank parities and square-factor comparisons.
+Direct source SHA256 432c80cde525b1ba8813cb70f8656842b45c538d48fa4c2862e7500c1cda9fcb
+Verifier SHA256 8f108fa584ad1c50f595d52e14291ddcf9d22f10323c9cd212dcde0e325872a3
+Finite cross-check only. Public ranks are external comparison data, never proof premises.

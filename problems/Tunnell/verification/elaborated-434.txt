@@ -1,0 +1,16 @@
+PASS exact reconstruction from both original templates.
+PASS only Mathlib is imported by the baseline. The probe directly applies both results.
+Source SHA256 dd9db34db0e921a3778e179d180885743e71de9946a4048fc2653aff4499ab03  audit/FrozenBaseline.lean
+Source SHA256 72047e54ce6706a182e5ef97643dfce68aa70945106cc20f2e0467315eb91244  standalone/TunnellBoth.lean
+Source SHA256 f566c70a598988f628a43a8e8f4b2dcc38e35211408f5062214a541b700b3104  audit/ElaboratedTargets.lean
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+OpenAI math 25d68c071b4859f800ddbe07a3d51f37830104d2
+Strict Lean check audit/FrozenBaseline.lean exit 0
+'Conjectures.MathEncyclopedia.TunnellConverseOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.MathEncyclopedia.TunnellConverseEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strict Lean check standalone/TunnellBoth.lean exit 0
+'TunnellElaboratedTargets.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TunnellElaboratedTargets.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strict Lean check audit/ElaboratedTargets.lean exit 0
+PASS both fresh proof terms inhabit the original Mathlib-only propositions.

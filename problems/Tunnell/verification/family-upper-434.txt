@@ -1,0 +1,7 @@
+Source SHA256 50356088a03bb0364fdf294fcdf7fbe387bcf03118d03562f5fd050d88f77c8d  standalone/FamilyUpper.lean
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+OpenAI math 25d68c071b4859f800ddbe07a3d51f37830104d2
+'TunnellFamily.unbounded_counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strict Lean check FamilyUpper.lean exit 0
+PASS all expected theorem names and exactly the three standard axioms.

@@ -1,0 +1,18 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+OpenAI math 25d68c071b4859f800ddbe07a3d51f37830104d2
+Root OAI.NumberTheory.BSD.RADCOM
+Build flag warningAsError False
+Dependency modules 14599
+Current successful records 14599
+Successful modules with output 1
+Source bytes 79185000
+Olean bytes (public files only) 1486784032
+Olean bytes (server parts) 82396024
+Olean bytes (private parts) 6828192048
+Olean bytes (all parts) 8397372104
+SHA256 of sorted source digests 703218a095935d5293f245d6dc7093660fcdfffdb5f5a034c8debff5c9e21d83
+Root build fingerprint 00921aa1735f601c0b73ac22e89e887ff974fbe83e0dd0800159d3a35579462b
+PASS dependency closure, actual sources, build inputs, exit status and object sizes
+SHA256 of compressed module ledger 01a306685fd8e4793cfacffd2828f49fa8a55d3402ec83ecc82a5bed90b26d96
+Check final theorem types and axioms in separate Lean logs.

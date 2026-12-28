@@ -1,0 +1,17 @@
+Exact normalized coefficients on squarefree m from 1 through 1000000.
+Two independently computed histograms per form were compared during table generation.
+One signed byte per index. -128 marks zero or a non-squarefree index.
+For m>2 the signed coefficient k is (2*T1-T2)/4. For m=1,2 divide by 2.
+Normalization sqrt(m)*L_m(1)/L_1(1) equals weight*k^2, for the squarefree part only.
+PASS 607926 squarefree rows. Minimum signed coefficient -94, maximum 100.
+PASS all 1000000 count flags after removal of square factors, and 10000 Lean count rows.
+PASS direct two-axis recount of the first example in all 152 observed (weight,abs(k)) cells.
+Weight | squarefree | zero | abs(k)=1 | first equality at positive threshold | maximum abs(k)
+1 | 1 | 0 | 1 | 1 | 1
+2 | 1 | 0 | 1 | 2 | 1
+4 | 405285 | 221032 | 2343 | 3 | 100
+8 | 202639 | 111680 | 1811 | 10 | 72
+Counts are finite checks. No external rank data are used to determine these coefficients.
+Raw signed coefficient table SHA256 9fba77fe36305f46fa747ac6105c7fa81ab0178ca1b1405fdc31f7cf74a8cb0d
+Compressed data SHA256 df5d9eede3e641a7f0735c32d958d622306b390ddbc624bc958f3f7c343cb24c
+Query source SHA256 f4f4d88ba09951d8ba6337451bb38bd05c452798d1203cb1867ba38d8fe95416

@@ -1,0 +1,20 @@
+PASS manifest 28 files.
+PASS all 5742 rational triangles, 4258 reduced count mismatches and boundary tests.
+PASS recorded proof checks in Lean 4.36.0 and 10002 exact outputs.
+PASS recorded proof checks in Lean 4.34.1 and 10002 exact outputs.
+PASS strict compilation standalone/Witness.lean
+PASS strict compilation standalone/PackedCounts.lean
+PASS strict compilation standalone/FiniteCriterion.lean
+PASS strict compilation audit/FiniteTenThousand.lean
+PASS strict compilation standalone/TableFactor.lean
+PASS strict compilation standalone/TableChunks.lean
+PASS strict compilation standalone/CertifiedTable.lean
+PASS strict compilation audit/TableTenThousand.lean
+PASS verified exact outputs from 0 through 10001.
+Replayed 1 of 8 through standalone.Witness
+Replayed 2 of 8 through standalone.PackedCounts
+Replayed 3 of 8 through standalone.FiniteCriterion
+Replayed 8 of 8 through audit.TableTenThousand
+PASS direct kernel dependency walk from 923 theorem entries over 11653 constants. Axioms [propext, Classical.choice, Quot.sound].
+Duplicate theorem bodies rechecked under temporary names 0.
+PASS kernel replay on Mathlib. Modules 8, declarations 1639, theorem constants 923, unsafe or partial skipped 6, theorems skipped 0, new axioms 0.
